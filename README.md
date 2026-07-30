@@ -12,10 +12,9 @@ The projects demonstrate a complete full-custom digital IC design flow, from tra
 |---------|-------|
 | **01 – Transmission-Gate Logic** | Design and implementation of CMOS transmission-gate circuits including Inverter, AND, OR, NAND, NOR, XOR, XNOR, Multiplexer, and Demultiplexer. |
 | **02 – Combinational Circuits** | Transistor-level implementation of arithmetic and combinational circuits including Half Adder, Full Adder, Half Subtractor, Full Subtractor, Decoder, Encoder, Multiplexer, and Demultiplexer. |
-| **03 – Sequential Circuits** | Design of D Flip-Flops, T Flip-Flops, Master–Slave architectures, and edge-triggered sequential circuits with complete custom layout and physical verification. |
+| **03 – Sequential Circuits** | Design of D Flip-Flops, T Flip-Flops, Master–Slave architectures, edge-triggered sequential circuits, and complete custom layouts with physical verification. |
 | **04 – Counters** | Design and verification of a transistor-level 4-bit asynchronous counter using custom sequential building blocks. |
-| **05 – 11T Standard Cell Library** | Design and layout of an 11T standard cell library emphasizing fixed cell-height methodology, Euler path optimization, diffusion sharing, power rails, pin accessibility, routing strategy, and cell abutment. |
-| **06 – Verification & Post-Layout Analysis** | Physical verification using DRC and LVS, parasitic extraction (PEX), extracted-view simulation, and post-layout performance evaluation. |
+| **05 – 11T Standard Cell Library** | Development of an 11T standard cell library emphasizing Euler path optimization, diffusion sharing, fixed cell-height layout, power rail planning, routing strategy, and cell abutment. |
 
 ---
 
@@ -28,8 +27,7 @@ Digital-Custom-IC/
 ├── 02-Combinational-Circuits/
 ├── 03-Sequential-Circuits/
 ├── 04-Counters/
-├── 05-11T-Standard-Cell-Library/
-└── 06-Verification-and-Extraction/
+└── 05-11T-Standard-Cell-Library/
 ```
 
 ---
@@ -47,7 +45,7 @@ Digital-Custom-IC/
 | **7** | Layout Versus Schematic (LVS) |
 | **8** | Parasitic Extraction (PEX) |
 | **9** | Post-Layout Simulation |
-| **10** | Timing, Power, Area, and Performance Analysis |
+| **10** | Performance Analysis (Timing, Power & Area) |
 
 ---
 
@@ -67,11 +65,11 @@ Digital-Custom-IC/
 
 | Circuit Design | Physical Design | Verification & Analysis |
 |----------------|-----------------|-------------------------|
-| Transmission-Gate Logic | Full-Custom Layout | Design Rule Check (DRC) |
+| CMOS Transmission-Gate Logic | Full-Custom Layout | Design Rule Check (DRC) |
 | Combinational Circuit Design | 11T Standard Cell Methodology | Layout Versus Schematic (LVS) |
 | Sequential Circuit Design | Euler Path Optimization | Parasitic Extraction (PEX) |
 | Counter Design | Diffusion Sharing & Cell Abutment | Post-Layout Simulation |
-| Hierarchical Digital Design | Power Rail Planning & Routing | Timing, Power, and Area Analysis |
+| Hierarchical Digital Design | Power Rail Planning & Routing | Timing, Power & Area Analysis |
 
 ---
 
@@ -79,19 +77,18 @@ Digital-Custom-IC/
 
 Each project includes:
 
-- Design objectives and circuit specifications
+- Design objectives
+- Circuit architecture and operating principle
 - Logic function and truth table
 - Euler path analysis (where applicable)
 - Transistor-level schematic
 - Symbol and testbench
 - Pre-layout simulation results
-- Full-custom layout
+- Full-custom layout implementation
 - DRC verification
 - LVS verification
 - Parasitic extraction (PEX)
-- Post-layout simulation
+- Post-layout simulation results
 - Performance analysis
 - Design observations and key learnings
-
-
 
