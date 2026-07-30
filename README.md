@@ -1,85 +1,25 @@
 # Digital Custom IC Design
 
-This repository showcases transistor-level digital custom IC designs developed using **Synopsys Custom Compiler** with the **SAED32/28 CMOS PDK**.
+This repository showcases transistor-level digital custom IC design projects implemented using **Synopsys Custom Compiler** with the **SAED32/28 CMOS Process Design Kit (PDK)**.
 
-I designed, simulated, laid out, and physically verified transmission-gate logic cells, sequential circuits, and a 4-bit asynchronous counter using a complete custom IC flow from schematic entry through DRC, LVS, parasitic extraction, and post-layout validation.
+The projects demonstrate a complete full-custom digital IC design flow, from transistor-level schematic design and functional simulation to custom layout, physical verification, parasitic extraction, and post-layout performance analysis.
 
-## Project Highlights
+---
 
-- Transmission-gate-based logic cells
-- Positive- and negative-edge-triggered D flip-flops
-- Positive- and negative-edge-triggered T flip-flops
-- Master–slave sequential architectures
-- 4-bit asynchronous counter
-- Full-custom transistor-level layouts
-- DRC-clean and LVS-matched implementations
-- Parasitic extraction and extracted-view analysis
+# Projects
 
-## Featured Projects
+| Project | Scope |
+|---------|-------|
+| **01 – Transmission-Gate Logic** | Design and implementation of CMOS transmission-gate circuits including Inverter, AND, OR, NAND, NOR, XOR, XNOR, Multiplexer, and Demultiplexer. |
+| **02 – Combinational Circuits** | Transistor-level implementation of arithmetic and combinational circuits including Half Adder, Full Adder, Half Subtractor, Full Subtractor, Decoder, Encoder, Multiplexer, and Demultiplexer. |
+| **03 – Sequential Circuits** | Design of D Flip-Flops, T Flip-Flops, Master–Slave architectures, and edge-triggered sequential circuits with complete custom layout and physical verification. |
+| **04 – Counters** | Design and verification of a transistor-level 4-bit asynchronous counter using custom sequential building blocks. |
+| **05 – 11T Standard Cell Library** | Design and layout of an 11T standard cell library emphasizing fixed cell-height methodology, Euler path optimization, diffusion sharing, power rails, pin accessibility, routing strategy, and cell abutment. |
+| **06 – Verification & Post-Layout Analysis** | Physical verification using DRC and LVS, parasitic extraction (PEX), extracted-view simulation, and post-layout performance evaluation. |
 
-### Transmission-Gate Logic
+---
 
-Implemented transistor-level transmission-gate circuits including:
-
-- Inverter
-- AND
-- OR
-- NAND
-- NOR
-- XOR
-- XNOR
-- Multiplexer
-- Demultiplexer
-
-Each circuit includes schematic design, functional simulation, custom layout, DRC, LVS, and extracted-layout verification.
-
-### Sequential Circuits
-
-Designed and implemented:
-
-- D flip-flop
-- Positive-edge-triggered master–slave D flip-flop
-- Negative-edge-triggered master–slave D flip-flop
-- Positive-edge-triggered master–slave T flip-flop
-- Negative-edge-triggered master–slave T flip-flop
-
-These designs demonstrate clock-controlled storage, complementary clocking, master–slave operation, transistor-level timing, and layout-aware implementation.
-
-### 4-Bit Asynchronous Counter
-
-Integrated custom-designed flip-flop stages into a 4-bit asynchronous counter and verified the complete circuit through pre-layout simulation, physical layout, DRC, LVS, and parasitic extraction.
-
-## Design Flow
-
-```text
-Logic Definition
-      ↓
-Transistor-Level Schematic
-      ↓
-Symbol and Testbench
-      ↓
-Pre-Layout Simulation
-      ↓
-Custom Layout
-      ↓
-DRC
-      ↓
-LVS
-      ↓
-Parasitic Extraction
-      ↓
-Post-Layout Verification
-```
-
-## Tools and Technology
-
-- **Schematic and Layout:** Synopsys Custom Compiler
-- **Simulation:** Synopsys PrimeSim
-- **Physical Verification:** Synopsys IC Validator
-- **Parasitic Extraction:** Synopsys StarRC
-- **Technology:** SAED32/28 CMOS PDK
-
-## Repository Structure
+# Repository Structure
 
 ```text
 Digital-Custom-IC/
@@ -88,37 +28,70 @@ Digital-Custom-IC/
 ├── 02-Combinational-Circuits/
 ├── 03-Sequential-Circuits/
 ├── 04-Counters/
-├── 05-Standard-Cell-Layout/
+├── 05-11T-Standard-Cell-Library/
 └── 06-Verification-and-Extraction/
 ```
 
-## Skills Demonstrated
+---
 
-- Transistor-level digital circuit design
-- Transmission-gate logic
-- Sequential logic and master–slave architecture
-- Hierarchical circuit integration
-- Full-custom layout
-- Clock and signal routing
-- Power-rail planning
-- DRC and LVS debugging
-- Parasitic extraction
-- Post-layout functional verification
+# Standard Design Flow
 
-## Documentation
+| Step | Design Stage |
+|:---:|--------------|
+| **1** | Logic Definition & Boolean Analysis |
+| **2** | Transistor-Level Schematic Design |
+| **3** | Symbol Creation & Testbench Development |
+| **4** | Functional Pre-Layout Simulation |
+| **5** | Full-Custom Layout Implementation |
+| **6** | Design Rule Check (DRC) |
+| **7** | Layout Versus Schematic (LVS) |
+| **8** | Parasitic Extraction (PEX) |
+| **9** | Post-Layout Simulation |
+| **10** | Timing, Power, Area, and Performance Analysis |
+
+---
+
+# Design Environment
+
+| Category | Tool |
+|----------|------|
+| **Technology** | SAED32/28 CMOS PDK |
+| **Schematic & Layout** | Synopsys Custom Compiler |
+| **Circuit Simulation** | Synopsys PrimeSim |
+| **Physical Verification** | Synopsys IC Validator |
+| **Parasitic Extraction** | Synopsys StarRC |
+
+---
+
+# Technical Skills Demonstrated
+
+| Circuit Design | Physical Design | Verification & Analysis |
+|----------------|-----------------|-------------------------|
+| Transmission-Gate Logic | Full-Custom Layout | Design Rule Check (DRC) |
+| Combinational Circuit Design | 11T Standard Cell Methodology | Layout Versus Schematic (LVS) |
+| Sequential Circuit Design | Euler Path Optimization | Parasitic Extraction (PEX) |
+| Counter Design | Diffusion Sharing & Cell Abutment | Post-Layout Simulation |
+| Hierarchical Digital Design | Power Rail Planning & Routing | Timing, Power, and Area Analysis |
+
+---
+
+# Project Deliverables
 
 Each project includes:
 
-- Circuit objective
-- Operating principle
-- Truth table or state behavior
+- Design objectives and circuit specifications
+- Logic function and truth table
+- Euler path analysis (where applicable)
 - Transistor-level schematic
-- Testbench
-- Pre-layout waveform
-- Layout implementation
-- DRC result
-- LVS result
-- Extracted layout
-- Post-layout result
-- Design observations
+- Symbol and testbench
+- Pre-layout simulation results
+- Full-custom layout
+- DRC verification
+- LVS verification
+- Parasitic extraction (PEX)
+- Post-layout simulation
+- Performance analysis
+- Design observations and key learnings
+
+
 
